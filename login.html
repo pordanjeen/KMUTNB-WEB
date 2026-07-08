@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KMUTNB - Login</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 2.5rem 3rem;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+    h1 { font-size: 2rem; color: #e94560; margin-bottom: 0.4rem; text-align: center; }
+    p.sub { color: #a0aec0; text-align: center; margin-bottom: 1.8rem; font-size: 0.95rem; }
+    label { display: block; font-size: 0.85rem; color: #a0aec0; margin-bottom: 0.3rem; }
+    input {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      font-size: 1rem;
+      margin-bottom: 1.2rem;
+      transition: border 0.3s;
+    }
+    input:focus { outline: none; border-color: #e94560; }
+    button {
+      width: 100%;
+      padding: 0.85rem;
+      background: #e94560;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s, transform 0.2s;
+    }
+    button:hover { background: #c73652; transform: translateY(-1px); }
+    .footer { text-align: center; margin-top: 1.2rem; color: #a0aec0; font-size: 0.9rem; }
+    .footer a { color: #e94560; text-decoration: none; }
+    nav { text-align: center; margin-top: 1.5rem; }
+    nav a { color: #e94560; text-decoration: none; margin: 0 0.7rem; font-size: 0.95rem; }
+    nav a:hover { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🔐 Login</h1>
+    <p class="sub">Sign in to your KMUTNB account</p>
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="student@kmutnb.ac.th" />
+    <label for="password">Password</label>
+    <input type="password" id="password" placeholder="••••••••" />
+    <button type="submit">Sign In</button>
+    <div class="footer">
+      Don't have an account? <a href="register.html">Register</a>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</body>
+</html>
